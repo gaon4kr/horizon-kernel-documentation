@@ -1,1 +1,2 @@
 /sys/kernel/debug/ged/hal/previous_freqency --> should be frequency, is it the reason of the error?
+found! drivers/misc/mediatek/gpu/ged/src/ged_hal.c --> edit [freqency] to [frequency]

@@ -1,0 +1,14 @@
+both the compiler [gcc] and [clang] were automatically back to [/usr/bin] after reboot.
+my working compiler is not there, i need to re-configure it everytime
+
+needed commands:
+
+export PATH="/home/gaon/clang/bin:/home/gaon/gcc/bin:/home/gaon/gcc/arm/bin:$PATH"
+(additional)
+export ARCH=arm64
+export CC=clang
+export LD=/home/gaon/clang/bin/ld.lld
+export HOSTLD=/usr/bin/ld
+export CLANG_TRIPLE=aarch64-linux-gnu-
+export CROSS_COMPILE=/home/gaon/gcc/bin/aarch64-linux-android-
+export CROSS_COMPILE_ARM32=/home/gaon/gcc/arm/bin/arm-linux-androideabi-

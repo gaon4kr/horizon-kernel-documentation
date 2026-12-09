@@ -8,3 +8,6 @@ CLANG_TRIPLE=aarch64-linux-gnu-
 CROSS_COMPILE=/home/user/gcc/bin/aarch64-linux-android-
 CROSS_COMPILE_ARM32=/home/user/gcc/arm/bin/arm-linux-androideabi-
 2>&1 | tee build.log
+
+
+-- recompile = same command

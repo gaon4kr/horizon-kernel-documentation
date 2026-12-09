@@ -1,4 +1,16 @@
 This kernel was intended to be better than the last kernel i made
+
+# Features
+- Root Flexibility
+- Better responsiveness
+- Overclocked CPU
+- Overclocked GPU
+- Overclocked CCi
+- Overvolted CPU
+- Overvolted GPU
+- Overvolted CCI
+
+
 # removed KSU from kernel
 as you guys know, GAON-NEXT-KERNEL used KSU as its built in root. 
 But now I want it to just removed from the kernel entirely, and suggest using magisk instead.

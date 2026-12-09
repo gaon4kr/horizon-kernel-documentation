@@ -17,3 +17,4 @@ if cpu = 75°C, then = Adaptive throttle
 
 
 ZSTD --> chmod 755 *.sh
+check zstd --> adb shell su -c 'cat /sys/block/zram0/comp_algorithm'

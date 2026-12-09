@@ -11,6 +11,9 @@ if cpu = 75°C, then = Adaptive throttle
 ## Plan
 - add d2w feature [done]
 - add fast charge feature [mt6370_pmu_charger.c] -->> IGNORED for now
-- change zram to zstd as default [done -> need fixing]
+- change zram to zstd as default [done -> need fixing -> module focused]
 - init.d support
 - DriveDroid support
+
+
+ZSTD --> chmod 755 *.sh

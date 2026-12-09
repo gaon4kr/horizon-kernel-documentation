@@ -1,0 +1,15 @@
+M    .tmp_kallsyms1.o
+  KSYM    .tmp_kallsyms2.o
+  LD      vmlinux
+  SORTEX  vmlinux
+  SYSMAP  System.map
+  DTC     arch/arm64/boot/dts/mediatek/mt6765.dtb
+  Building modules, stage 2.
+  MODPOST 2 modules
+  LD [M]  net/ipv4/tcp_htcp.ko
+  LD [M]  net/ipv4/tcp_westwood.ko
+  CAT     arch/arm64/boot/mtk.dtb
+  OBJCOPY arch/arm64/boot/Image
+  GZIP    arch/arm64/boot/Image.gz
+  CAT     arch/arm64/boot/Image.gz-dtb
+make[1]: Leaving directory '/home/gaon/10-alps/out'

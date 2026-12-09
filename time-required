@@ -1,0 +1,14 @@
+# Beta --
+This version is the most frustating thing i encountered, after spending more than 4 hours, the feature i added does not work,
+the worst thing after all, WiFi and Hotspot does not work.
+
+# K1 --
+This version is the best outcome, even though I spent like more than 5 hours for researching and re-configuring,
+spent all night from 9PM to 2AM, finally the kernel is usable.
+
+# Possible Cause
+I have a lot of issues compiling Beta version,I had to disable the wireguard config and protection layer on the kernel.
+[stackprotect STRONG or smth, I kinda forgot]
+I even forgot what issues I encountered, maybe all those thing are the ones who made Beta version unusable.
+
+However, K1 exist, just use it!

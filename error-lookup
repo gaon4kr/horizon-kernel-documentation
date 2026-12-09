@@ -1,0 +1,3 @@
+if make: *** [Makefile:152: sub-make] Error 2
+then 
+grep -n -i -E 'error:|fatal error:|undefined reference|No such file|Error [0-9]' build.log | head -30

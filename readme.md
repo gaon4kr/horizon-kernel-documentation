@@ -4,7 +4,7 @@ as you guys know, GAON-NEXT-KERNEL used KSU as its built in root.
 But now I want it to just removed from the kernel entirely, and suggest using magisk instead.
 
 # Why use magisk?
-This device is non-GKI
-KSU version is too old [0.9.2 - 1.0.0].
-most module i use did not work properly with this version of KSU.
+This device is non-GKI --
+KSU version is too old [0.9.2 - 1.0.0]. --
+most module i use did not work properly with this version of KSU. --
 Magisk is more supported because it did not require GKI kernel for the latest version.

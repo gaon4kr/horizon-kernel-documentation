@@ -1,5 +1,12 @@
 This kernel was intended to be better than the last kernel i made
 
+# GUIDE
+for those who wanna know about this project
+go to readme.md -> source.md -> time-required -> project-reasons -> install-tutorial
+
+just go to install-tutorial if you just wanna install it right away
+
+
 # Features
 - Root Flexibility
 - Better responsiveness

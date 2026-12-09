@@ -10,4 +10,4 @@ if cpu = 75°C, then = Adaptive throttle
 
 ## Plan
 - add d2w feature [done]
-- add fast charge feature [mt6370_pmu_charger.c]
+- add fast charge feature [mt6370_pmu_charger.c] -->> IGNORED for now

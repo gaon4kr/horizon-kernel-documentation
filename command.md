@@ -80,3 +80,6 @@ CROSS_COMPILE_ARM32=/home/user/gcc/arm/bin/arm-linux-androideabi- \
 
 ### More Info ###
 CPU is C62, but the changes didn't work, change C62LY too to see if it works.
+
+### Compile AK3 ###
+zip -r9 Kernel.zip * -x .git README.md *placeholder

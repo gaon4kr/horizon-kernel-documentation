@@ -9,4 +9,4 @@ drivers/misc/mediatek/gpu/ged/src/ged_hal.c
 if cpu = 75°C, then = Adaptive throttle
 
 ## Plan
-- add d2w feature
+- add d2w feature [done]

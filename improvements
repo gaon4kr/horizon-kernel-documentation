@@ -7,3 +7,6 @@ drivers/misc/mediatek/gpu/ged/src/ged_hal.c
 ---------
 # thermal throttling decreaser
 if cpu = 75°C, then = Adaptive throttle
+
+## Plan
+- add d2w feature

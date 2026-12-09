@@ -8,7 +8,8 @@ CROSS_COMPILE=/home/gaon/gcc/bin/aarch64-linux-android- \
 CROSS_COMPILE_ARM32=/home/gaon/gcc/arm/bin/arm-linux-androideabi- \
 2>&1 | tee build.log
 --------------------------
-removed LD to prevent error like: 
+## removed LD to prevent error like: 
+--------------------------
 505:ld.lld: error: target emulation unknown: -m or at least one .o file required
 506:make[3]: *** [../scripts/Makefile.build:508: sound/drivers/built-in.o] Error 1
 507:make[2]: *** [../scripts/Makefile.build:648: sound/drivers] Error 2

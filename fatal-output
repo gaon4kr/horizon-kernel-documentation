@@ -1,0 +1,3 @@
+make: *** [Makefile:<number>: sub-make] Error <number>
+-- if example, then
+make: *** [Makefile:152: sub-make] Error 2

@@ -1,8 +1,0 @@
-- Flash TWRP
-- Flash desired 64 bit ROM
-- Flash ALPS 0.4 Vendor (64 bit)
-- Flash Magisk (optional)
-- Flash the Kernel
-- Flash gapps (optional)
-
-# Note: install magisk first before gapps, might not affect anything, but I recommend to do it like I did.

@@ -11,3 +11,5 @@ CROSS_COMPILE_ARM32=/home/gaon/gcc/arm/bin/arm-linux-androideabi- \
 
 
 -- recompile = same command
+-- Remove LD if encounter error in [error-fix] file
+-- go to [error-fix] to learn more.

@@ -1,0 +1,9 @@
+GAON-NEXT KERNEL was a good kernel, but the file for the kernel source is already gone because my OS changed.
+I changed OS from Arch Linux to Linux Mint [Zena] because of many issues I encountered when making custom kernel.
+
+However, I forgot how to setup the environment and fix the whole error because I lost all the documentation files.
+But after hours researching and hours of reconfiguring, the kernel is finally made, with better features.
+To prevent lost to the documentation file, I'm gonna put it inside my github.
+
+I was just planning to make a further update to GAON-NEXT, but i realized that the file is gone,
+and decided to go all-in for a brand new custom kernel with better features.

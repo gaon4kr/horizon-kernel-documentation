@@ -28,3 +28,9 @@ KSU version is too old [0.9.2 - 1.0.0]. --
 most module i use did not work properly with this version of KSU. --
 Magisk is more supported because it did not require GKI kernel for the latest version.
 However, this kernel has no built in root, making it flexible when you want root or not.
+
+# add info
+had to modify 2 part of cpu 
+-C62
+-C62Y
+for changing frequency

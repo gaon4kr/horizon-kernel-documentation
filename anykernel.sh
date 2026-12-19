@@ -25,7 +25,7 @@ PATCH_VBMETA_FLAG=auto;
 
 . tools/ak3-core.sh;
 
-dump_boot;
+split_boot;
 
-write_boot;
+flash_boot;
 
